@@ -12,7 +12,6 @@ while(i <= a):
     if i < a:
         print("+", end =" ")
     i+=1
-
 print(f"\nSum of all {sum}")
     
    
