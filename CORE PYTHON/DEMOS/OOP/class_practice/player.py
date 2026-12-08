@@ -7,5 +7,5 @@ class Player():
         self.matches = matches
 
     def getState(self):
-
-
+        return self.state
+    
