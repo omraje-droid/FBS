@@ -39,7 +39,6 @@ try:
     with open("Student1.txt", "r") as f:
         data = f.read()
         print(data)
-
 except Exception as e:
     print("Error:", e)
 
